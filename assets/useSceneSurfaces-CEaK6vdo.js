@@ -1,0 +1,1 @@
+import{Tc as e,lt as t}from"./index-DLR0N65O.js";var n={};function r(r){return e(e=>(e.layouts,e.unlocked,e.visitorPreviewLocationId,t(r)?.sceneSurfaces??n))}export{r as t};

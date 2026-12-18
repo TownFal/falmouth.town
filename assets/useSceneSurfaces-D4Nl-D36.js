@@ -1,1 +1,0 @@
-import{Sc as e,ct as t}from"./index-CCMbSKp-.js";var n={};function r(r){return e(e=>(e.layouts,e.unlocked,e.visitorPreviewLocationId,t(r)?.sceneSurfaces??n))}export{r as t};
