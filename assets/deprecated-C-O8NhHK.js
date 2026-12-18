@@ -1,0 +1,1 @@
+var e=(e,t)=>{e.updateRanges[0]=t};export{e as t};
