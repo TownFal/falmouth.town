@@ -1,0 +1,1 @@
+import{Ds as e,it as t}from"./index-BGLs06Kh.js";var n={};function r(r){return e(e=>(e.layouts,e.unlocked,e.visitorPreviewLocationId,t(r)?.sceneSurfaces??n))}export{r as t};
