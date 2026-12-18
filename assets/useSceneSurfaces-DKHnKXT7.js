@@ -1,1 +1,0 @@
-import{ft as e,tc as t}from"./index-B_9G6rG-.js";var n={};function r(r){return t(t=>(t.layouts,t.unlocked,t.visitorPreviewLocationId,e(r)?.sceneSurfaces??n))}export{r as t};
