@@ -1,0 +1,1 @@
+import{y as e}from"./studioPreviewPublish-CC3UPi2m.js";import{t}from"./jsx-runtime-LKYXHABd.js";var n=t();function r({children:t}){return e(e=>e.unlocked)?(0,n.jsx)(n.Fragment,{children:t}):null}export{r as t};

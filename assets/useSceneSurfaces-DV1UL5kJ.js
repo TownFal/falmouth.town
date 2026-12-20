@@ -1,0 +1,1 @@
+import{a as e,y as t}from"./studioPreviewPublish-CC3UPi2m.js";var n={};function r(r){return t(t=>(t.layouts,t.unlocked,t.visitorPreviewLocationId,e(r)?.sceneSurfaces??n))}export{r as t};
