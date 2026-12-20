@@ -1,0 +1,1 @@
+import{C as e,x as t}from"./stMawes-DLMnROCS.js";var[n,r]=e.at(-1),i=-2.62,a={x:n-3.3*Math.sin(i),z:r-3.3*Math.cos(i),yaw:i,deck:t,label:`Prince of Wales Pier`},o={position:[n,t+.15,r],yaw:2.08};function s([e,t,i]){return Math.abs(t-12.65)<2.35&&Math.hypot(e-n,i-r)<4.5}export{o as n,s as r,a as t};
